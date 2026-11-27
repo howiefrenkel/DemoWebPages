@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 454 434">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #4777f3;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-1, .cls-3 {
+        stroke-width: 8px;
+      }
+
+      .cls-4 {
+        fill: #1c1e20;
+      }
+
+      .cls-4, .cls-2, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12 {
+        stroke-width: 0px;
+      }
+
+      .cls-13 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-5 {
+        fill: #ee8c86;
+      }
+
+      .cls-6 {
+        fill: #fdcb36;
+      }
+
+      .cls-14 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-15 {
+        clip-path: url(#clippath-3);
+      }
+
+      .cls-16 {
+        clip-path: url(#clippath-2);
+      }
+
+      .cls-7 {
+        fill: #000;
+      }
+
+      .cls-17 {
+        fill: #fff;
+        stroke: #1b1f20;
+        stroke-miterlimit: 10;
+        stroke-width: 10px;
+      }
+
+      .cls-18 {
+        opacity: .3;
+      }
+
+      .cls-8 {
+        fill: #50b079;
+      }
+
+      .cls-3 {
+        stroke: #abcb48;
+      }
+
+      .cls-9 {
+        fill: #4777f3;
+      }
+
+      .cls-19 {
+        isolation: isolate;
+      }
+
+      .cls-10 {
+        fill: #adcd46;
+      }
+
+      .cls-11 {
+        fill: #ccaedf;
+      }
+
+      .cls-12 {
+        fill: #1b1e1f;
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-2" x="-8.7" y="-20.8" width="454.2" height="455.3"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <path class="cls-2" d="M412.9,98.5h-221.8V9.9l187.4.2c16.7-1.1,38.3,11.8,34.5,44.5l-.2,43.8h0Z"/>
+    </clipPath>
+    <clipPath id="clippath-2">
+      <rect class="cls-2" x="166.5" y="202.3" width="181.5" height="48"/>
+    </clipPath>
+    <clipPath id="clippath-3">
+      <rect class="cls-2" x="359.3" y="306.8" width="53.3" height="87"/>
+    </clipPath>
+  </defs>
+  <g id="hero-Investly-phone-dots">
+    <circle id="Ellipse_62" data-name="Ellipse 62" class="cls-11" cx="82" cy="364" r="67.7"/>
+    <circle id="Ellipse_62-2" data-name="Ellipse 62-2" class="cls-6" cx="50.4" cy="61.7" r="15.2"/>
+    <circle id="Ellipse_62-3" data-name="Ellipse 62-3" class="cls-5" cx="434.8" cy="247.7" r="8.5"/>
+    <g class="cls-13">
+      <g id="Group_4137" data-name="Group 4137">
+        <g id="Group_4136" data-name="Group 4136">
+          <g id="Group_4131" data-name="Group 4131">
+            <rect id="Rectangle_844" data-name="Rectangle 844" class="cls-12" x="76.1" y="102.1" width="8.1" height="62.2" rx="3.4" ry="3.4"/>
+            <rect id="Rectangle_845" data-name="Rectangle 845" class="cls-12" x="417.7" y="102.1" width="8.1" height="62.2" rx="3.4" ry="3.4"/>
+            <rect id="Rectangle_846" data-name="Rectangle 846" class="cls-12" x="417.7" y="168.4" width="8.1" height="62.2" rx="3.4" ry="3.4"/>
+            <rect id="Rectangle_847" data-name="Rectangle 847" class="cls-17" x="83.3" y="5.1" width="334.3" height="715.8" rx="37.6" ry="37.6"/>
+          </g>
+          <g id="Group_1004" data-name="Group 1004">
+            <g id="Ellipse_14" data-name="Ellipse 14">
+              <circle id="Ellipse_73" data-name="Ellipse 73" class="cls-2" cx="255.9" cy="226.9" r="136.1"/>
+              <circle id="Ellipse_74" data-name="Ellipse 74" class="cls-1" cx="255.9" cy="226.9" r="127.7"/>
+            </g>
+            <g id="Ellipse_16" data-name="Ellipse 16">
+              <circle id="Ellipse_75" data-name="Ellipse 75" class="cls-2" cx="255" cy="226.9" r="118.2"/>
+              <circle id="Ellipse_76" data-name="Ellipse 76" class="cls-3" cx="255" cy="226.9" r="112.7"/>
+            </g>
+            <g id="Path_1043" data-name="Path 1043">
+              <path id="Path_1077" data-name="Path 1077" class="cls-2" d="M255.4,99.9c69.9,0,126.6,56.7,126.6,126.6s-56.7,126.6-126.6,126.6-126.6-56.7-126.6-126.6h0c0-69.9,56.7-126.6,126.6-126.6h0Z"/>
+              <path id="Path_1078" data-name="Path 1078" class="cls-8" d="M255.4,110.7c-63.8,0-115.7,51.9-115.7,115.7s51.9,115.7,115.7,115.7,115.7-51.9,115.7-115.7-51.9-115.7-115.7-115.7M255.4,102.3c68.6,0,124.2,55.6,124.2,124.2s-55.6,124.2-124.2,124.2-124.2-55.6-124.2-124.2c0-68.6,55.6-124.2,124.2-124.2Z"/>
+            </g>
+          </g>
+          <circle id="Ellipse_62-4" data-name="Ellipse 62-4" class="cls-9" cx="143.8" cy="89.4" r="32.3"/>
+          <circle id="Ellipse_63" data-name="Ellipse 63" class="cls-8" cx="127.2" cy="143.8" r="9.5"/>
+          <g class="cls-14">
+            <g id="Group_4132" data-name="Group 4132">
+              <g id="Group_1004-2" data-name="Group 1004-2" class="cls-18">
+                <g id="Ellipse_14-2" data-name="Ellipse 14-2">
+                  <circle id="Ellipse_77" data-name="Ellipse 77" class="cls-2" cx="313.4" cy="-65.9" r="136.1"/>
+                  <path id="Path_1079" data-name="Path 1079" class="cls-1" d="M313.4-193.6c70.6,0,127.3,57.2,127.7,127.7.4,70-56.8,127-127.7,127.7-70.6.6-127.7-57.2-127.7-127.7,0-70.5,57.2-127.7,127.7-127.7h0Z"/>
+                </g>
+                <g id="Ellipse_16-2" data-name="Ellipse 16-2">
+                  <circle id="Ellipse_78" data-name="Ellipse 78" class="cls-2" cx="312.5" cy="-65.9" r="118.2"/>
+                  <circle id="Ellipse_79" data-name="Ellipse 79" class="cls-3" cx="312.5" cy="-65.9" r="112.7"/>
+                </g>
+                <g id="Path_1043-2" data-name="Path 1043-2">
+                  <path id="Path_1080" data-name="Path 1080" class="cls-2" d="M313-192.9c69.9,0,126.6,56.7,126.6,126.6h0c0,70-56.7,126.7-126.6,126.7h0c-69.9,0-126.6-56.7-126.6-126.6h0c0-70,56.7-126.7,126.6-126.7h0Z"/>
+                  <path id="Path_1081" data-name="Path 1081" class="cls-8" d="M313-182.1c-63.8,0-115.7,51.9-115.7,115.7s51.9,115.7,115.7,115.7,115.7-51.9,115.7-115.7-51.9-115.7-115.7-115.7M313-190.5c68.6,0,124.2,55.6,124.2,124.2,0,68.6-55.5,124.2-124.1,124.2,0,0,0,0-.1,0-68.6,0-124.2-55.5-124.2-124.1,0,0,0,0,0-.1,0-68.6,55.5-124.2,124.1-124.2,0,0,0,0,.1,0h0Z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g id="Logo">
+            <g class="cls-16">
+              <g id="Group_4133" data-name="Group 4133">
+                <g id="Group_3929" data-name="Group 3929">
+                  <path id="Path_2411" data-name="Path 2411" class="cls-9" d="M175.5,206.6c0,2.3-1.8,4.3-4.2,4.4h-.3c-2.4.1-4.4-1.7-4.5-4,0,0,0,0,0,0v-.3c0-2.3,1.8-4.3,4.2-4.4h.3c2.4-.1,4.4,1.7,4.5,4,0,0,0,0,0,0v.3"/>
+                  <rect id="Rectangle_1186" data-name="Rectangle 1186" class="cls-7" x="166.9" y="213.2" width="8.2" height="25.6"/>
+                  <path id="Path_2412" data-name="Path 2412" class="cls-7" d="M178.1,213.2h7.9v3.5h.1c1.7-2.7,4.7-4.4,7.9-4.3,5.6,0,8.9,4,8.9,9.7v16.7h-8.2v-15c0-2.7-1.4-4.6-4-4.6s-4.5,2.3-4.5,5.4v14.2h-8.2v-25.6h.1Z"/>
+                  <path id="Path_2413" data-name="Path 2413" class="cls-7" d="M203.8,213.2h8.4l3.5,11.6c.8,2.6,1.4,5.2,1.4,5.2h.1l1.4-5.2,3.6-11.6h8.2l-8.9,25.6h-8.8l-8.9-25.6Z"/>
+                  <path id="Path_2414" data-name="Path 2414" class="cls-7" d="M229.7,226c0-7.7,5.4-13.5,13.2-13.5,3.2,0,6.3,1.1,8.8,3.2,3.1,2.8,4.6,7.3,4.5,12.5h-18.4c.5,3.5,2.4,5.6,5.8,5.6,1.9,0,3.7-1.1,4.5-2.9h8c-.7,2.6-2.3,4.9-4.6,6.4-2.4,1.6-5.1,2.4-8,2.4-8.5,0-13.7-5.9-13.7-13.6M247.9,223.3c-.3-3.1-2.2-5-4.9-5s-4.7,2-5.3,5h10.2Z"/>
+                  <path id="Path_2415" data-name="Path 2415" class="cls-7" d="M336.6,213.2h-7.7v14.2c0,3.2-1.8,5.4-4.5,5.4s-4-1.9-4-4.6v-15h-8.2v16.7c0,5.7,3.3,9.7,8.9,9.7,3.2,0,6.2-1.6,7.9-4.3h.2v3.5c0,3.9-1.9,5.6-5.1,5.6-1.8.1-3.4-.9-4-2.6h-7.5c.6,2.4,2,4.6,4,6.1,2.2,1.6,4.8,2.4,7.5,2.4,7.9,0,12.3-5.4,12.3-11.5h0v-25.6h.2Z"/>
+                  <path id="Path_2416" data-name="Path 2416" class="cls-7" d="M257.6,230.9h7.7c.3,2.6,2,3.5,4.7,3.5s4-.9,4-2.6-3.1-2.6-6.5-3.2c-4.5-.8-9.2-2-9.2-8s5-8.2,11.1-8.2,11.2,3.2,11.6,8.2h-7.5c-.3-2.3-1.9-3-4.1-3s-3.6.8-3.6,2.4,2.9,2.1,6.2,2.7c4.5.8,9.8,1.9,9.8,8.5s-5,8.5-11.7,8.5-12.2-3.1-12.5-8.8"/>
+                  <path id="Path_2417" data-name="Path 2417" class="cls-7" d="M285.6,232.1v-13.8h-3.4v-5.1h3.4v-8.1h8v8.1h4.7v5.1h-4.7v12c0,2,1.1,2.5,2.9,2.5h1.8v6c-1.5.3-3,.4-4.5.4-4.8,0-8.2-1.6-8.2-7.1"/>
+                  <rect id="Rectangle_1187" data-name="Rectangle 1187" class="cls-7" x="300.9" y="203" width="8.3" height="35.7"/>
+                  <path id="Path_2418" data-name="Path 2418" class="cls-9" d="M348,235.2c0,2.5-1.9,4.6-4.4,4.7-2.5,0-4.6-1.9-4.7-4.4,0-2.5,1.9-4.6,4.4-4.7,0,0,0,0,0,0h.2c2.4-.1,4.4,1.7,4.5,4,0,0,0,0,0,0v.3"/>
+                </g>
+              </g>
+            </g>
+            <g id="Logo_Example" data-name="Logo Example">
+              <g id="Group_1221" data-name="Group 1221">
+                <path id="Path_1033" data-name="Path 1033" class="cls-2" d="M181.2,208c0,2.3-1.8,4.2-4.1,4.2,0,0,0,0,0,0h-.3c-2.3,0-4.3-1.7-4.4-4v-.3c0-2.3,1.8-4.2,4.1-4.2,0,0,0,0,0,0h.3c2.3,0,4.3,1.7,4.4,4v.3Z"/>
+                <rect id="Rectangle_902" data-name="Rectangle 902" class="cls-2" x="173" y="214.4" width="7.9" height="24.7"/>
+                <path id="Path_1034" data-name="Path 1034" class="cls-2" d="M183.8,214.4h7.6v3.4h.1c1.7-2.6,4.6-4.2,7.7-4.1,5.4,0,8.6,3.9,8.6,9.4v16.2h-7.9v-14.6c0-2.6-1.3-4.4-3.9-4.4s-4.4,2.2-4.4,5.2v13.7h-7.9v-24.8h.1Z"/>
+                <path id="Path_1035" data-name="Path 1035" class="cls-2" d="M208.7,214.4h8.2l3.4,11.2,1.4,5h0s.6-2.5,1.4-5l3.4-11.2h7.9l-8.6,24.7h-8.5l-8.6-24.7Z"/>
+                <path id="Path_1036" data-name="Path 1036" class="cls-2" d="M233.7,226.8c0-7.4,5.2-13.1,12.8-13.1,3.1,0,6.1,1,8.5,3.1,3,2.7,4.4,7,4.4,12.1h-17.9c.5,3.3,2.3,5.4,5.6,5.4,1.9,0,3.6-1.1,4.4-2.8h7.7c-.7,2.5-2.3,4.7-4.4,6.2-2.3,1.6-5,2.4-7.8,2.3-8.2,0-13.3-5.7-13.3-13.2h0ZM251.3,224.1c-.3-3-2.1-4.8-4.7-4.8s-4.6,1.9-5.1,4.8h9.8,0Z"/>
+                <path id="Path_1037" data-name="Path 1037" class="cls-2" d="M337.2,214.3h-7.4v13.7c0,3.1-1.7,5.2-4.4,5.2s-3.9-1.8-3.9-4.4v-14.6h-7.9v16.2c0,5.5,3.2,9.4,8.6,9.4,3.1,0,6-1.5,7.7-4.1h.1v3.4c0,3.7-1.8,5.4-4.9,5.4-1.7.1-3.3-.9-3.9-2.5h-7.2c.5,2.4,1.9,4.5,3.9,5.9,2.1,1.5,4.7,2.3,7.3,2.3,7.7,0,11.9-5.3,11.9-11.1h0v-24.8h0Z"/>
+                <path id="Path_1038" data-name="Path 1038" class="cls-2" d="M260.7,231.5h7.5c.3,2.5,1.9,3.4,4.6,3.4s3.9-.9,3.9-2.5-3-2.5-6.3-3.1c-4.3-.7-8.9-1.9-8.9-7.7s4.9-7.9,10.7-7.9,10.8,3.1,11.2,7.9h-7.3c-.3-2.2-1.8-2.9-4-2.9s-3.4.7-3.4,2.3,2.8,2,6,2.6c4.4.7,9.5,1.8,9.5,8.2s-4.8,8.2-11.3,8.2-11.8-3-12.1-8.5h0Z"/>
+                <path id="Path_1039" data-name="Path 1039" class="cls-2" d="M287.8,232.7v-13.4h-3.3v-5h3.3v-7.9h7.7v7.9h4.5v5h-4.5v11.7c0,1.9,1.1,2.4,2.8,2.4h1.7v5.8c-1.4.3-2.9.4-4.3.4-4.6,0-7.9-1.5-7.9-6.8h0Z"/>
+                <path id="Path_1040" data-name="Path 1040" class="cls-2" d="M302.7,204.5h8v34.6h-8v-34.6Z"/>
+                <path id="Path_1041" data-name="Path 1041" class="cls-2" d="M348.3,235.7c0,2.4-1.8,4.4-4.2,4.5-2.4,0-4.4-1.8-4.5-4.2s1.8-4.4,4.2-4.5c0,0,0,0,0,0h.1c2.3,0,4.3,1.7,4.4,4v.2h0Z"/>
+              </g>
+            </g>
+            <g id="_" data-name=" " class="cls-19">
+              <g id="Group_4134" data-name="Group 4134" class="cls-19">
+                <path id="Path_1083" data-name="Path 1083" class="cls-4" d="M345.8,216.7c0,2-1.6,3.6-3.6,3.6s-3.6-1.6-3.6-3.6c0-2,1.6-3.6,3.6-3.6h0c2,0,3.6,1.6,3.6,3.6,0,0,0,0,0,0ZM345,216.7c0-1.5-1.4-2.7-2.9-2.7-1.5,0-2.7,1.4-2.7,2.9,0,1.5,1.3,2.7,2.8,2.7,1.6,0,2.8-1.3,2.8-2.8,0,0,0,0,0,0ZM343,217.3l.9,1.2h-1l-.8-1.2h-.5v1.2h-.9v-3.7h1.6c.9,0,1.4.4,1.4,1.3s-.3,1-.8,1.2h0ZM341.6,216.6h.7c.4,0,.6-.1.6-.5s-.2-.5-.6-.5h-.7v1Z"/>
+              </g>
+            </g>
+          </g>
+          <g class="cls-15">
+            <g id="Group_4135" data-name="Group 4135">
+              <circle id="Ellipse_62-5" data-name="Ellipse 62-5" class="cls-10" cx="393.1" cy="346.6" r="32.3"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

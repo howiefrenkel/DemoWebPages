@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff5d7;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke-width: 0px;
+      }
+
+      .cls-4 {
+        fill: none;
+      }
+
+      .cls-4, .cls-5 {
+        stroke: #000;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2.5px;
+      }
+
+      .cls-2, .cls-5 {
+        fill: #fdcb36;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <circle class="cls-1" cx="50" cy="50" r="50"/>
+  <g id="streamlinehq-business-climb-top-business-products-24">
+    <polygon class="cls-3" points="49.2 56.1 55.1 47.3 57.9 47 63 53.9 64.6 57.6 56.7 63.2 48.4 57.4 49.2 56.1"/>
+    <polygon class="cls-2" points="36.7 77.5 79 78 66 57.2 56.9 64.2 48.8 58.3 36.7 77.5"/>
+    <path id="Path_186" data-name="Path 186" class="cls-4" d="M48.3,58.1l8.6,5.7,8.6-5.9"/>
+    <path id="Path_187" data-name="Path 187" class="cls-5" d="M56.9,21.8h18.1c.5,0,.9.3,1.1.8.2.5.1,1-.1,1.4l-2.7,3.5c-.3.5-.3,1.1,0,1.6l2.7,3.6c.3.4.3.9.1,1.4-.2.4-.6.7-1.1.8h-18.1"/>
+    <path id="Path_185" data-name="Path 185" class="cls-5" d="M35.6,78.2h-13.8s15-22.5,15-22.5l7.1,9.2"/>
+    <line id="Line_19" data-name="Line 19" class="cls-4" x1="56.9" y1="46.4" x2="56.9" y2="21.8"/>
+    <path id="Path_184" data-name="Path 184" class="cls-4" d="M35.6,78.2l19.1-30.3c.9-1.2,2.7-1.5,3.9-.5.2.1.4.3.5.5l19.1,30.3h-42.6Z"/>
+  </g>
+</svg>
