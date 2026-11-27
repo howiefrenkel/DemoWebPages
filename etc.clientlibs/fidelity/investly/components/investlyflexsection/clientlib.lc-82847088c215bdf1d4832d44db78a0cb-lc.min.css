@@ -1,0 +1,6 @@
+.inv-flex-section. .inv-flex-title{font-family:"BRShapeBold" !important;font-size:24px !important;font-weight:700 !important;margin-top:0 !important;margin-bottom:20px !important;display:flex;gap:10px}
+.inv-flex-section .inv-flex-title img{width:30px;height:30px;margin:-5px 4px 0 0}
+.inv-flex-section li{position:relative;margin-left:0 !important;padding-left:30px !important;list-style:none}
+.inv-flex-section .inv-rte ol li{list-style:auto;padding-left:2px !important;margin-left:28px !important;line-height:27px !important;color:#000 !important;font-size:18px !important;font-weight:300}
+@media(max-width:991.98px){.inv-flex-section{padding:24px !important}
+}

@@ -1,0 +1,473 @@
+.fd-gds-component.fd-tabs-container {
+    width: 100%;
+	    padding: 48px 0;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs {
+    width: 100%;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop {
+    z-index: 1400;
+}
+
+@media screen and (max-width: 991px) {
+    .fd-gds-component.fd-tabs-container .fd-tabs-desktop {
+        display:none !important;
+    }
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop {
+    width: 100%;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    border-bottom: 1px solid #d3eaeb;
+    background-color: transparent !important;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop--center {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    padding: 0 48px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop--left {
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tablist {
+    list-style-type: none !important;
+    margin: 0 !important;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__item {
+    position: relative;
+    display: inline-block;
+    margin: 0;
+    padding: 24px 24px 22px;
+    font-size: 18px;
+    line-height: 28px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__item:hover {
+    background-color: #eceeef;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__item {
+    margin-left: 1px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__item::before {
+    content: "";
+    display: inline-block;
+    height: 24px;
+    width: 1px;
+    background-color: #daddde;
+    position: absolute;
+    left: -1px;
+    top: calc(50% - 11px);
+    z-index: -1;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__item:first-of-type {
+    margin-left: 0;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__item:first-of-type::before {
+    display: none;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop--with-icon .fd-tabs-desktop__item {
+    padding: 16px 24px 14px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__icon {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 8px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__icon--default {
+    display: block;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__icon--active {
+    display: none;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tab--hide {
+    display: none !important;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tab[aria-selected=true] {
+    color: #1A2020;
+    border-bottom: 4px solid #4777f5;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tab[aria-selected=true] .fd-tabs-desktop__icon--default {
+    display: none;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tab[aria-selected=true] .fd-tabs-desktop__icon--active {
+    display: block;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tab[aria-selected=true]::before {
+    top: calc(50% - 10px);
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tab-label {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more {
+    display: none;
+    position: relative;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-item {
+    height: 100%;
+    margin-left: 1px !important;
+    white-space: nowrap;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-item svg.fd-tabs-desktop__arrow-icon {
+    position: relative;
+    bottom: 1px;
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-left: 8px;
+    stroke-width: 2;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-item::before {
+    content: "";
+    display: inline-block !important;
+    height: 24px;
+    width: 1px;
+    background-color: #daddde;
+    position: absolute;
+    left: -1px;
+    top: calc(50% - 11px);
+    z-index: -1;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-label {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-droplist {
+    list-style-type: none !important;
+    margin: 0 !important;
+    padding: 8px 0;
+    display: none;
+    position: absolute;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    height: -webkit-fit-content;
+    height: -moz-fit-content;
+    height: fit-content;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: flex-start;
+    -webkit-box-shadow: 0 2px 6px 0 rgba(0,0,0,.25);
+    box-shadow: 0 2px 6px 0 rgba(0,0,0,.25);
+    z-index: 1400;
+    background-color: #fff;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more--active .fd-tabs-desktop__more-item {
+    /*background-color: #eceeef;
+    color: #1f262b;*/
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more--active .fd-tabs-desktop__more-item svg.fd-tabs-desktop__arrow-icon {
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+    bottom: 0;
+    top: 1px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more--active .fd-tabs-desktop__more-droplist {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    left: 1px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-tab {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 10px 24px;
+    font-size: 18px;
+    line-height: 28px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-tab:hover {
+    background-color: #eceeef;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-icon--default {
+    display: block;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-icon--active {
+    display: none;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-tab[aria-selected=true] {
+    color: #1A2020;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-tab[aria-selected=true] .fd-tabs-desktop__more-icon--default {
+    display: none;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__more-tab[aria-selected=true] .fd-tabs-desktop__more-icon--active {
+    display: block;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop--with-icon .fd-tabs-desktop__more-tab {
+    padding: 10px 24px 10px 60px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop--with-icon .fd-tabs-desktop__more-icon {
+    position: absolute;
+    left: 24px;
+    top: 13px;
+}
+
+@media screen and (min-width: 992px) {
+    .fd-gds-component.fd-tabs-container .fd-tabs-mobile {
+        display:none;
+    }
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile {
+    width: 100%;
+    border-bottom: 1px solid #dcdee1;
+    background-color: #fff;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__scroll-mask {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: block;
+    height: 100%;
+    width: 34px;
+    background: -webkit-gradient(linear, left top, right top, from(rgba(255, 255, 255, 0.4)), to(rgba(255, 255, 255, 0.8)));
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0.8) 100%);
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tablist {
+    width: 100%;
+    list-style-type: none;
+    margin: 0;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    overflow-y: hidden;
+    overflow-x: scroll;
+	padding-inline-start: 0;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab {
+    position: relative;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    display: inline-block;
+    margin: 0;
+    padding: 11px 40px 12px;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: center;
+    margin-left: 1px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab::before {
+    content: "";
+    display: inline-block;
+    height: 24px;
+    width: 1px;
+    background-color: #daddde;
+    position: absolute;
+    left: -1px;
+    top: calc(50% - 11px);
+    z-index: -1;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab:first-of-type {
+    margin-left: 0;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab:first-of-type::before {
+    display: none
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile--with-icon .fd-tabs-mobile__tab {
+    padding: 10px 20px 8px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__icon {
+    width: 22px;
+    height: 22px;
+    margin-bottom: 4px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__icon--default {
+    display: block;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__icon--active {
+    display: none;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab[aria-selected=true] {
+    color: #1A2020;
+    border-bottom: 2px solid #4777F5;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab[aria-selected=true] .fd-tabs-mobile__icon--default {
+    display: none;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab[aria-selected=true] .fd-tabs-mobile__icon--active {
+    display: block;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab[aria-selected=true]::before {
+    top: calc(50% - 10px);
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab-label {
+    display: inline-block;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-tabpannels {
+    width: 100%;
+	margin-top: 50px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-tabpannels__edit-title {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-tabpannels__tabpannel {
+    display: none;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-tabpannels__tabpannel--edit {
+    display: block;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-tabpannels__tabpannel--show {
+    display: block;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-focus:focus-visible {
+    outline: #338ed8 solid 3px;
+    z-index: 1;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop--with-icon .fd-tabs-desktop__item {
+    padding: 16px 56px 14px;
+    border-radius: 24px 24px 0 0;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tab[aria-selected=true] {
+    
+    margin-bottom: -2px;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__item:hover {
+    background-color: #D3EAEB  ;
+	border-radius:24px 24px 0 0;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tab-label,
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab-label {
+    color: #1A2020;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__item:hover .fd-tabs-desktop__tab-label,
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tab[aria-selected=true] .fd-tabs-desktop__tab-label,
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__tab[aria-selected=true]{
+    font-family: "BRShapeBold" !important;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab[aria-selected=true] .fd-tabs-mobile__tab-label {
+    font-family: "BRShapeBold" !important;
+}
+
+.fd-gds-component.fd-tabs-container .fd-tabs-desktop__item::before,
+.fd-gds-component.fd-tabs-container .fd-tabs-mobile__tab::before {
+    display: none !important;
+}
