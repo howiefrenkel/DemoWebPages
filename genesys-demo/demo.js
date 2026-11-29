@@ -1,6 +1,6 @@
 /**
  * Contact page demo actions:
- *   1. Request a callback  -> Genesys Web Messenger custom attributes + message
+ *   1. Request a callback  -> POST /api/v2/conversations/callbacks (presenter token, PKCE)
  *   2. Email an agent      -> pre-filled email (mailto) or optional JSON endpoint
  *
  * Genesys command reference:
@@ -116,45 +116,25 @@
     );
   }
 
-  // ----------------------------------------------------------- Genesys helpers
-  function genesysCommand(name, args) {
-    return new Promise(function (resolve, reject) {
-      if (typeof window.Genesys !== "function") {
-        reject(new Error("Genesys Messenger is not loaded"));
-        return;
-      }
-      window.Genesys("command", name, args || {}, resolve, function (err) {
-        reject(err || new Error(name + " failed"));
-      });
-    });
-  }
-
-  function whenMessagingReady() {
-    return new Promise(function (resolve, reject) {
-      if (typeof window.Genesys !== "function") {
-        reject(new Error("Genesys Messenger is not loaded"));
-        return;
-      }
-      var done = false;
-      var timer = setTimeout(function () {
-        if (!done) {
-          done = true;
-          reject(new Error("Messenger did not become ready (check the deployment key and that this site's domain is allowed in the deployment)."));
-        }
-      }, 15000);
-      window.Genesys("subscribe", "MessagingService.ready", function () {
-        if (done) return;
-        done = true;
-        clearTimeout(timer);
-        resolve();
-      });
-    });
-  }
-
   // ---------------------------------------------------------------- callback
+  // The browser never talks to the Genesys API directly (that would need a secret).
+  // It posts to the callback proxy, which creates the callback with
+  // POST /api/v2/conversations/callbacks using an OAuth client-credentials token.
+  function pad(n) {
+    return (n < 10 ? "0" : "") + n;
+  }
+
+  // value for <input type="datetime-local" min=...> in the visitor's local time
+  function localInputValue(d) {
+    return (
+      d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()) +
+      "T" + pad(d.getHours()) + ":" + pad(d.getMinutes())
+    );
+  }
+
   function buildCallbackForm() {
     var form = el("form", { class: "demo-form", novalidate: "novalidate" });
-    form.appendChild(field("cbName", "Name", input("cbName", "text", { autocomplete: "name", required: "required" })));
+    form.appendChild(field("cbName", "Name", input("cbName", "text", { autocomplete: "name", required: "required", maxlength: "80" })));
     form.appendChild(
       field(
         "cbPhone",
@@ -176,22 +156,85 @@
         ])
       )
     );
-    form.appendChild(
-      field(
-        "cbWhen",
-        "Preferred date and time",
-        input("cbWhen", "datetime-local"),
-        "Optional. Leave blank to be called back as soon as an agent is available."
-      )
-    );
+
+    // Callback time: "Now" (default) or a chosen date/time
+    var whenSelect = select("cbWhenMode", [
+      ["now", "Now (as soon as an agent is available)"],
+      ["later", "Schedule for a later date and time\u2026"],
+    ]);
+    var whenInput = input("cbWhen", "datetime-local");
+    whenInput.min = localInputValue(new Date());
+    var whenWrap = el("div", { class: "demo-field demo-when-later", hidden: "hidden" }, [
+      el("label", { for: "cbWhen", text: "Date and time" }),
+      whenInput,
+    ]);
+    whenSelect.addEventListener("change", function () {
+      var later = whenSelect.value === "later";
+      whenWrap.hidden = !later;
+      if (later) {
+        whenInput.min = localInputValue(new Date());
+        whenInput.focus();
+      }
+    });
+    form.appendChild(field("cbWhenMode", "When should we call?", whenSelect));
+    form.appendChild(whenWrap);
+
     form.appendChild(
       field("cbLang", "Language", select("cbLang", [["en", "English"], ["fr", "Fran\u00e7ais"]]))
     );
+
     form.appendChild(el("button", { class: "demo-btn", type: "submit", text: "Request callback" }));
     return form;
   }
 
+  // Creates the callback directly with the Genesys Cloud Platform API using the
+  // presenter's access token (PKCE sign-in, see auth.js).
+  //   POST /api/v2/conversations/callbacks
+  //   https://developer.genesys.cloud/routing/conversations/callbacks-guide
+  function createCallback(payload) {
+    var token = window.DemoAuth && window.DemoAuth.getToken();
+    if (!token) return Promise.reject(new Error("AUTH"));
+    return fetch(window.DemoAuth.apiBase() + "/api/v2/conversations/callbacks", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: "Bearer " + token },
+      body: JSON.stringify(payload),
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (body) {
+        if (r.ok) return body;
+        if (r.status === 401) {
+          window.DemoAuth.logout();
+          throw new Error("AUTH");
+        }
+        var detail = body && (body.message || body.error) ? ": " + (body.message || body.error) : "";
+        if (r.status === 403) {
+          throw new Error("Your Genesys Cloud user is missing the conversation:callback:create permission" + detail);
+        }
+        throw new Error("Genesys Cloud returned HTTP " + r.status + detail);
+      });
+    });
+  }
+
   function openCallback() {
+    // Presenter must be signed in (Login button in the banner).
+    if (!window.DemoAuth || !window.DemoAuth.isLoggedIn()) {
+      var notice = el("div", { class: "demo-form" }, [
+        el("button", {
+          class: "demo-btn",
+          type: "button",
+          text: "Login to Genesys Cloud",
+          onclick: function () {
+            window.DemoAuth.login(window.location.href);
+          },
+        }),
+      ]);
+      openModal(
+        "Login required",
+        "Sign in to Genesys Cloud (presenter login) before requesting a callback. You\u2019ll return to this page afterwards.",
+        notice
+      );
+      return;
+    }
+
     var form = buildCallbackForm();
     var modal = openModal(
       "Request a callback",
@@ -210,53 +253,37 @@
           form.cbPhone.focus()
         );
 
-      var whenLocal = form.cbWhen.value; // yyyy-MM-ddTHH:mm in visitor's time zone
-      var whenIso = "";
-      var whenText = "as soon as possible";
-      if (whenLocal) {
-        var d = new Date(whenLocal);
-        if (isNaN(d.getTime()) || d.getTime() < Date.now() - 60000) {
-          return setStatus(modal, "err", "Please choose a time in the future, or leave it blank."), form.cbWhen.focus();
+      var scheduled = null; // null = Now: omit callbackScheduledTime so it is queued immediately
+      var whenText = "as soon as an agent is available";
+      if (form.cbWhenMode.value === "later") {
+        var d = new Date(form.cbWhen.value);
+        if (!form.cbWhen.value || isNaN(d.getTime()) || d.getTime() < Date.now() - 60000) {
+          return setStatus(modal, "err", "Please choose a date and time in the future, or select Now."), form.cbWhen.focus();
         }
-        whenIso = d.toISOString(); // UTC - ready for Architect ToDateTime()
-        whenText = d.toLocaleString();
+        scheduled = d.toISOString(); // UTC ISO-8601, e.g. 2026-12-01T15:30:00.000Z
+        whenText = "on " + d.toLocaleString();
       }
 
-      // Everything below becomes Participant Data on the conversation.
-      // Read it in Architect with "Get Participant Data" using the same key names.
-      var attributes = {
-        requestType: CB.requestType || "callback",
-        callbackName: name,
-        callbackPhone: phone,
-        callbackReason: form.cbReason.value,
-        callbackScheduledTime: whenIso, // "" = ASAP
-        callbackLanguage: form.cbLang.value,
-        callbackQueueName: CB.queueName || "",
-        callbackQueueId: CB.queueId || "",
-        sourcePage: window.location.href,
+      var payload = {
+        queueId: CB.queueId,
+        callbackUserName: name,
+        callbackNumbers: [phone],
+        data: {
+          reason: form.cbReason.value,
+          language: form.cbLang.value,
+          source: "Investly demo website",
+        },
       };
-
-      var message = (CB.messageTemplate || "Callback request: please call {name} at {phone} ({when}).")
-        .replace("{name}", name)
-        .replace("{phone}", phone)
-        .replace("{when}", whenText);
+      if (CB.scriptId) payload.scriptId = CB.scriptId;
+      if (CB.callerId) payload.callerId = CB.callerId;
+      if (CB.callerIdName) payload.callerIdName = CB.callerIdName;
+      if (scheduled) payload.callbackScheduledTime = scheduled;
 
       var submit = form.querySelector("button[type=submit]");
       submit.disabled = true;
-      setStatus(modal, "info", "Sending your request\u2026");
+      setStatus(modal, "info", "Requesting your callback\u2026");
 
-      genesysCommand("Database.set", { messaging: { customAttributes: attributes } })
-        .then(function () {
-          return whenMessagingReady();
-        })
-        .then(function () {
-          return genesysCommand("MessagingService.sendMessage", { message: message });
-        })
-        .then(function () {
-          if (CB.openMessenger !== false) {
-            return genesysCommand("Messenger.open").catch(function () {});
-          }
-        })
+      createCallback(payload)
         .then(function () {
           showSuccess(
             modal,
@@ -266,11 +293,10 @@
         })
         .catch(function (err) {
           submit.disabled = false;
-          setStatus(
-            modal,
-            "err",
-            "Sorry, we couldn\u2019t send your request" + (err && err.message ? " (" + err.message + ")" : "") + ". Please try again."
-          );
+          if (err && err.message === "AUTH") {
+            return setStatus(modal, "err", "Your Genesys Cloud sign-in has expired. Close this window and click Login again.");
+          }
+          setStatus(modal, "err", (err && err.message ? err.message : "Sorry, something went wrong.") + " ");
           if (window.console) console.error("[demo] callback failed", err);
         });
     });
