@@ -12,7 +12,7 @@ window.DEMO_CONFIG = {
   auth: {
     // Client ID of the Genesys Cloud OAuth client (Grant Type: Code Authorization, PKCE).
     // Admin > Integrations > OAuth. See README.md "Genesys Cloud setup".
-    clientId: "",
+    clientId: "888bc962-5ebe-40e6-8689-3485eada506a",
 
     // Genesys Cloud region domain. apps.mypurecloud.com (US East) = "mypurecloud.com".
     region: "mypurecloud.com",
